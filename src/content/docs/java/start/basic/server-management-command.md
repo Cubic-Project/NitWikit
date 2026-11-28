@@ -80,7 +80,7 @@ bukkit.command.help
 
 能够通过分析 tab 补全，利用某些版本的漏洞，获取服务器插件列表。
 
-如果介意被获取插件，可以安装 `Plugin Hide Pro` 或 `CommandWhiteist` 插件。
+如果介意被获取插件，可以安装 `Plugin Hide Pro` 或 `CommandWhitelist` 插件。
 
 ## /op [玩家名称]
 
