@@ -62,7 +62,7 @@ title: 概述
 - EssentialsX 基础插件
 - Multiverse-Core 多世界管理
 - ~~ViaVersion，ViaBackwards 跨版本~~
-- AuthMe 登陆插件
+- AuthMe 登录插件
 - SkinRestorer 皮肤管理/皮肤修复
 - TrChat 聊天插件
 - MiniMotd MOTD 插件

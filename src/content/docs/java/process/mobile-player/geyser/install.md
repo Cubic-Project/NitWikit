@@ -64,7 +64,7 @@ Standalone 版本 可以作为一个独立的代理端启动。
 
 第一眼你可能会被全是英文的配置文件镇住，别急，善用翻译来理解配置文件中的注释~
 
-**在完成本教程的基础配置配置后，若需进阶，请参考 [此处](https://docs.superiormc.cn/v/geyser-wiki/user-guide/li-jie-pei-zhi) 的配置参考**。
+**在完成本教程的基础配置后，若需进阶，请参考 [此处](https://docs.superiormc.cn/v/geyser-wiki/user-guide/li-jie-pei-zhi) 的配置参考**。
 
 接下来，回到配置，映入你眼帘的应该是 bedrock 和 remote 两个大项：
 
@@ -136,7 +136,7 @@ above-bedrock-nether-building: false
 
 **`above-bedrock-nether-building`**：开启后你将被允许在下界高度 127 以上建造，缺点是整个下界中雾的颜色不再可变，将一直是红色 (GeyserExtras 可以解决这个问题)
 
-## floodagte
+## floodgate
 
 为进一步兼容，你需要安装 [Floodgate](https://geysermc.org/download#floodgate)，[MCSL 下载镜像](https://sync.mcsl.com.cn/core/Floodgate)
 

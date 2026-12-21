@@ -123,7 +123,7 @@ on TPARequestEvent:
 
 ![查找方法](_assets/SearchMethods.png)
 
-可以看到，最主要的是一个 `getBot()` 方法，在让我们看看这个方法会返回什么。
+可以看到，最主要的是一个 `getBot()` 方法，再让我们看看这个方法会返回什么。
 
 点击超链接，可以看到这个方法会返回一个 `Bot` 对象。
 
@@ -150,7 +150,7 @@ on BotJoin:
 
 这一过程也可适用于其他插件，比如 [zimzaza4](https://github.com/zimzaza4) 的 [Skript-Floodgate-Api](https://github.com/zimzaza4/Skript-Floodgate-Api)，
 
-就是利用 **skript-reflect** 来调用 [Floodagate API](https://wiki.geysermc.org/floodgate/api/)。
+就是利用 **skript-reflect** 来调用 [Floodgate API](https://wiki.geysermc.org/floodgate/api/)。
 
 可以查看下面的教程来详细学习 **skript-reflect** 的基础功能
 

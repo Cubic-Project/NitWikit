@@ -68,7 +68,7 @@ skin-hashes：
 
 头可以通过自定义玩家头部的 [NBT](/general/basics/what-is-nbt) 中的纹理字符串在此部分注册。除非手动更改该值，否则这些值不会在间歇泉启动时更新。因此，如果玩家的用户名或皮肤发生变化，它们不会改变。数据只是 base64 编码的 JSON。
 
-如果在 Paper 服务器上，则可以通过将项目握在手中并运行命令来获取头骨的此数据。这会将项目的 NBT 数据输出到聊天和控制台。
+如果在 Paper 服务器上，则可以通过将物品握在手中并运行命令来获取头骨的此数据。这会将物品的 NBT 数据输出到聊天和控制台。
 纹理字符串位于 `SkullOwner` 标签下、`Properties` 标签下、`textures` 标签下。例如：`/paper dumpitem`
 
 <!--markdownlint-disable line-length-->
@@ -82,7 +82,7 @@ skin-hashes：
 
 ### 皮肤哈希
 
-骷髅头可以通过 Minecraft 皮肤服务器上的皮肤哈希值在此部分注册。这位于 URL 的末尾。
+头颅可以通过 Minecraft 皮肤服务器上的皮肤哈希值在此部分注册。这位于 URL 的末尾。
 
 ## 快速提取
 

@@ -70,7 +70,7 @@ on join:
 2. 在 Skript 中，Loop 循环、wait 等操作由于需要进行上下文变量复制开销会更大一些；
 3. 正常使用 skript-reflect 反射等操作时，开销大概是 Java 原生调用的 1.5 ~ 5 倍。
 
-另外，Skript 的反射使用的是 MethedHandle，性能已经远远优于传统的 Java 反射，
+另外，Skript 的反射使用的是 MethodHandle，性能已经远远优于传统的 Java 反射，
 
 因此，Skript 的性能瓶颈主要在编写者的脚本逻辑上，而不是 Skript 本身。
 

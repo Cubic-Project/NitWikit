@@ -67,7 +67,7 @@ lip config GitHubMirrorURL https://github.bibk.top
 
 :::
 
-现在，你已成功安装了 LeviLamina 了，要启动它，请运行命今
+现在，你已成功安装了 LeviLamina 了，要启动它，请运行命令
 
 ```bash
 bedrock_server_mod.exe
@@ -110,7 +110,7 @@ bedrock_server_mod.exe
     - 双击 `PeEditor.exe` 并等待配置完成
     - 然后，你可以在目录中找到一个名为 `bedrock_server_mod.exe` 的新文件，原始文件 `bedrock_server.exe` 将重命名为 `bedrock_server.exe.bak`
 
-现在，你已成功安装了 LeviLamina 了，要启动它，请运行命今
+现在，你已成功安装了 LeviLamina 了，要启动它，请运行命令
 
 ```bash
 bedrock_server_mod.exe

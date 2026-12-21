@@ -52,7 +52,7 @@ default-character-set=utf8
 
 back_log = 50
 
-#不使用接听 TCP / IP 端口方法，mysqld 通过命名管道连接
+#不使用监听 TCP / IP 端口方法，mysqld 通过命名管道连接
 
 #skip-networking
 
@@ -98,7 +98,7 @@ thread_concurrency = 16
 
 query_cache_size = 64M
 
-#对应上一条设置，当查询的结果超过下面设置的大小时，将不会趣入到上面设置的缓存区中，避免了一个大的结果占据大量缓存。
+#对应上一条设置，当查询的结果超过下面设置的大小时，将不会存入到上面设置的缓存区中，避免了一个大的结果占据大量缓存。
 
 query_cache_limit = 2M
 
@@ -116,7 +116,7 @@ thread_stack = 800K
 
 #设置事务处理的级别，默认 REPEATABLE-READ，一般用它就即可，以下二行按顺序对应，
 
-#可读写未提交的数据，创建未提交的数据副本读写，未提交之前可读不可写，只允许串行序列招行事务。
+#可读写未提交的数据，创建未提交的数据副本读写，未提交之前可读不可写，只允许串行序列执行事务。
 
 # READ-UNCOMMITTED， READ-COMMITTED， REPEATABLE-READ， SERIALIZABLE
 
@@ -130,7 +130,7 @@ tmp_table_size = 64M
 
 #log-bin=mysql-bin
 
-#二进制日志格式，对就上一条，-建议混合格式
+#二进制日志格式，对应上一条，-建议混合格式
 
 #binlog_format=mixed
 
@@ -196,7 +196,7 @@ innodb_file_io_threads = 8
 
 innodb_thread_concurrency = 14
 
-#InnoDB 的事务日志快存行为，默认为 1，为 0 可减轻磁盘 I/0 操作，还有以为 2
+#InnoDB 的事务日志快存行为，默认为 1，为 0 可减轻磁盘 I/O 操作，还有以为 2
 
 innodb_flush_log_at_trx_commit = 1
 

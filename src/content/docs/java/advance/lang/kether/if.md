@@ -70,7 +70,7 @@ check 动作1 {symbol} 动作2
 
 ![](_assets/vul-check.png)
 
-## 分支判断 (if esle)
+## 分支判断 (if else)
 
 > https://kether.tabooproject.org/list.html#If_&_Else
 
@@ -122,7 +122,7 @@ if 条件 then {
 if 动作的连续使用
 
 ```txt
-/vul evel if 条件 1 then 动作 1 else if 条件 2 then 动作 2 else if 条件 3 then 动作 3
+/vul eval if 条件 1 then 动作 1 else if 条件 2 then 动作 2 else if 条件 3 then 动作 3
 ```
 
 多行语句

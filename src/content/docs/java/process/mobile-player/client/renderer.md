@@ -11,7 +11,7 @@ title: 渲染器
 | [MobileGlues](https://github.com/MobileGL-Dev/MobileGlues-release/releases) | Swung0x48 BZLZHH  | ?        |
 | [MobileGL](https://github.com/MobileGL-Dev/MobileGL)                        | Swung0x48 BZLZHH  | ?        |
 | LTW                                                                         | PojavLauncherTeam | ?        |
-| Mesa(Zink,VirGL,FreedReno,Panforst)                                         | Brian Paul        | ?        |
+| Mesa(Zink,VirGL,FreedReno,Panfrost)                                         | Brian Paul        | ?        |
 
 你可以在 [FCLRendererPlugin](https://github.com/ShirosakiMio/FCLRendererPlugin/releases/tag/Renderer) 下载插件，并且使用他们
 

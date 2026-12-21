@@ -107,4 +107,4 @@ Redpiler 运行时放置或破坏方块将导致重置并禁用 Redpiler。
 
 ## 其他
 
-更多有关 MCHPR 的介绍请查看 [README](https://github.com/MCHPR/MCHPRS/)
+更多有关 MCHPRS 的介绍请查看 [README](https://github.com/MCHPR/MCHPRS/)

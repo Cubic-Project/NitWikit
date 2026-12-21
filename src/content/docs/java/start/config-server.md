@@ -6,7 +6,7 @@ title: 配置服务端
 
 :::note
 
-本篇只包含`server.proprites`和`游戏规则`的解释，要想完整的配置服务端，请不要只依赖本篇。
+本篇只包含`server.properties`和`游戏规则`的解释，要想完整的配置服务端，请不要只依赖本篇。
 
 :::
 
@@ -21,9 +21,9 @@ title: 配置服务端
 - 服务器种子
 - 最大玩家数
 
-## server.proprites
+## server.properties
 
-这一小节配置文件都位于服务端根目录下的 `server.proprites` 文件。如需修改，请打开该文件并找到对应选项。
+这一小节配置文件都位于服务端根目录下的 `server.properties` 文件。如需修改，请打开该文件并找到对应选项。
 
 ### 正版验证
 

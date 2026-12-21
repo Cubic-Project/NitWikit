@@ -152,7 +152,7 @@ import { TabItem, Tabs } from "@astrojs/starlight/components";
 
 :::
 
-1. 在 `velocity.toml` 文件中将 `player-info-forwarding` 设置为 `modern`。
+1. 在 `velocity.toml` 文件中将 `player-info-forwarding-mode` 设置为 `modern`。
 2. 确保你的服务器已正确配置以使用 Velocity 转发。
 
 ### 为 Paper 配置现代转发
@@ -196,7 +196,7 @@ import { TabItem, Tabs } from "@astrojs/starlight/components";
 
 1. `legacy` 转发是 BungeeCord 启用 IP 转发时使用的玩家信息转发协议。
 2. 它广泛支持且兼容性强，但 **不安全**。
-3. 在 `velocity.toml` 中将 `player-info-forwarding` 设置为 `legacy`。
+3. 在 `velocity.toml` 中将 `player-info-forwarding-mode` 设置为 `legacy`。
 4. 确保服务器能接受 Velocity 发送的转发玩家数据。
 
 :::
@@ -204,7 +204,7 @@ import { TabItem, Tabs } from "@astrojs/starlight/components";
 ### 传统转发增加安全性
 
 - 对于托管在共享主机上的代理，Velocity 可选地支持 **BungeeGuard**。
-    - 将 `velocity.toml` 中的 `player-info-forwarding` 设置为 `bungeeguard`。
+    - 将 `velocity.toml` 中的 `player-info-forwarding-mode` 设置为 `bungeeguard`。
     - 在 BungeeGuard 配置的令牌部分添加 `forwarding.secret` 文件中的值。
 
 ### 为 Spigot / Paper 配置传统转发
@@ -213,7 +213,7 @@ import { TabItem, Tabs } from "@astrojs/starlight/components";
 2. 重新启动服务器。
 
 <details>
-  <summary>点击展开 - 为 Sponge/Fabric 配置传送转发</summary>
+  <summary>点击展开 - 为 Sponge/Fabric 配置传统转发</summary>
 
 ### 为 Sponge 配置传统转发
 

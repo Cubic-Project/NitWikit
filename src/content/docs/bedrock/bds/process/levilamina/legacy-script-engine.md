@@ -4,7 +4,7 @@ title: Legacy Script Engine (LSE)
 
 ## 什么是 Legacy Script Engine
 
-Legacy Script Engine 简称 LSE，是 LeviLamina 上的一系列插件，被用作 LiteLoader Scipt Engine (LLSE) 到 LeviScript (LS) 的过渡。
+Legacy Script Engine 简称 LSE，是 LeviLamina 上的一系列插件，被用作 LiteLoader Script Engine (LLSE) 到 LeviScript (LS) 的过渡。
 LSE 的一些特性与 LLSE 相同，你可以阅读 LLSE 来了解该插件的特点。以下是这两个插件的不同之处：
 
 1. LSE 只能在 LeviLamina 上运行，LLSE 只能在 LiteLoader 上运行

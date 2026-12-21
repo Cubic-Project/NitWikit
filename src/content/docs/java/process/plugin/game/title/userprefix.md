@@ -119,7 +119,7 @@ Many thanks to Jetbrains for kindly providing a license for me to work on this a
 > 如果你想添加或删除某个功能，没问题，如果你想在别的项目中使用部分代码，也没问题，唯一的要求是，使用了这段代码的项目也必须使用 GPL 协议。
 >
 > 需要注意的是，分发的时候，需要明确提供源代码和二进制文件，另外，用于某些程序的某些协议有一些问题和限制，你可以看一下 @PierreJoye 写的 Practical Guide to GPL Compliance 一文。使用 GPL
-> 协议，你必须在源代码代码中包含相应信息，以及协议本身。
+> 协议，你必须在源代码中包含相应信息，以及协议本身。
 >
 > _以上文字来自 [五种开源协议 GPL,LGPL,BSD,MIT,Apache](https://www.oschina.net/question/54100_9455) 。_
 

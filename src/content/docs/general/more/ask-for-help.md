@@ -83,7 +83,7 @@ sidebar_position: 7
 
 而不能：
 
-- PowerNukkitX 核心相关问题到 LeviLemina 交流群里提问
+- PowerNukkitX 核心相关问题到 LeviLamina 交流群里提问
 - 路由器配置相关问题到某插件官方交流群里提问
 - 卡服问题到其他游戏交流群里提问
 

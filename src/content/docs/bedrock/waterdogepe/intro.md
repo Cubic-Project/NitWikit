@@ -14,4 +14,4 @@ title: 概述
 
 WaterdogPE 是由旧版 Waterdog 代理开发者打造的全新《我的世界：基岩版》代理软件。
 
-本次新代理采用 Cloudbursts 协议库进行开发。
+本次新代理采用 Cloudburst 协议库进行开发。

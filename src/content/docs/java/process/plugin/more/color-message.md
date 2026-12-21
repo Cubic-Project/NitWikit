@@ -83,7 +83,7 @@ _除非他们自身引入了 Adventure 库 (如 PlaceholderAPI)。_
 
 :::tip
 
-有些插件只是需要 RGB 颜色，引入 Adventure 库可能会让插件变的非常臃肿，所以有相当部分的插件会使用其他库或自行实现
+有些插件只是需要 RGB 颜色，引入 Adventure 库可能会让插件变得非常臃肿，所以有相当部分的插件会使用其他库或自行实现
 
 然后在插件介绍页写“支持 MiniMessage”，其实只是使用与 MiniMessage 一样的语法，代码层面并不是 Adventure 库。
 

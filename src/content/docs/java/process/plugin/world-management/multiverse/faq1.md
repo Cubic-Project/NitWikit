@@ -20,7 +20,7 @@ title: 常见问题 1
 
 - Multiverse-Core
 - [PlaceHolderAPI](/java/process/plugin/plugin-dependencies/placeholderapi/intro)
-- [聖天插件](/java/process/plugin/management-tool/chat/intro)
+- [聊天插件](/java/process/plugin/management-tool/chat/intro)
 - [TAB 和计分板插件](/java/process/plugin/misc/tab-scoreboard/intro)
 - 其他你想展示中文世界名的插件
 

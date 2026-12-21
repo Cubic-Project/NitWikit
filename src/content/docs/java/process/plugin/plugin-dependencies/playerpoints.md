@@ -20,4 +20,4 @@ title: PlayerPoints
 
 老牌经济插件，和 Vault 不同的经济体系，即可以与 Vault 系经济共存。
 
-常被用作点卷 (而 Vault 则是“金币”)
+常被用作点券 (而 Vault 则是“金币”)

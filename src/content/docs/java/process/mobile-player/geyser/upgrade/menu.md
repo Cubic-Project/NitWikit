@@ -2,7 +2,7 @@
 title: 菜单插件
 ---
 
-目前主流的菜单插件主要是 MagicMenu 和 CrossplatForms，推荐使用 MagicMenu，相较于 CrossplatForms 更轻量，支持所有服务端核心，并且有跟更多功能
+目前主流的菜单插件主要是 MagicMenu 和 CrossplatForms，推荐使用 MagicMenu，相较于 CrossplatForms 更轻量，支持所有服务端核心，并且有更多功能
 
 ## 安装
 
@@ -213,7 +213,7 @@ menus:
 
 支持的插件：
 
-- EssentialX
+- EssentialsX
 - CMI
 - Sunlight
 - HuskHomes (仅单端)

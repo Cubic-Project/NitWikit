@@ -51,7 +51,7 @@ flowchart TD
 插件 -->|papi变量| PlaceHolderAPI --> 显示
 ```
 
-`build-in placeholder`，在此处我将其翻译为 "**内建变量**"。
+`built-in placeholder`，在此处我将其翻译为 "**内建变量**"。
 
 指的是插件没有通过 PlaceHolderAPI，而是由自己实现的一种变量。通常，这类变量只有这个插件自己可以使用。
 

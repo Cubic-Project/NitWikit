@@ -69,7 +69,7 @@ TAB 是一个用于在不同位置显示信息的多功能插件，旨在在功�
 
 ### 共用玩家列表（GLOBAL PLAYERLIST）​
 
-将全服（BungeeCore 或 Velocity 群组）的玩家展示在同个 TAB 中！
+将全服（BungeeCord 或 Velocity 群组）的玩家展示在同个 TAB 中！
 
 [点我查看文档](https://docs.superiormc.cn/v/tab-wiki/core-features/gong-yong-wan-jia-lie-biao)
 
@@ -87,7 +87,7 @@ TAB 是一个用于在不同位置显示信息的多功能插件，旨在在功�
 
 [点我查看文档](https://docs.superiormc.cn/v/tab-wiki/core-features/ji-fen-ban)
 
-### 各世界玩家列表（PRE WORLD PLAYERLIST）​
+### 各世界玩家列表（PER WORLD PLAYERLIST）​
 
 仅在 TAB 显示玩家所在世界的玩家
 
@@ -144,7 +144,7 @@ https://github.com/NEZNAMY/TAB/wiki/Developer-API
 替换插件文件夹中的 `message.yml` 接着 `/tab reload`
 
 <details>
-    <summary>mmessage.yml</summary>
+    <summary>message.yml</summary>
 
 <!-- autocorrect-disable -->
 
