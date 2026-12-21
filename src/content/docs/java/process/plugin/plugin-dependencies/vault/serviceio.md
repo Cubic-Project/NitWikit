@@ -42,7 +42,7 @@ ServiceIO 的一个关键特性是与现有 Vault 接口的无缝集成，允许
 - `/service info chat`: 查看已安装的 chat 提供插件
 - `/service info economy`: 查看已安装的经济提供插件
 - `/service info groups`: 查看已安装的群组提供插件
-- `/service info permissions`: 查看已安装的权提供插件
+- `/service info permissions`: 查看已安装的权限提供插件
 
 ## 权限
 

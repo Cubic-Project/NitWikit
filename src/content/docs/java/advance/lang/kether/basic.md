@@ -20,7 +20,7 @@ title: 基础
 
 :::note
 
-非调试 (`/vul evel`) 是不会看到这个的
+非调试 (`/vul eval`) 是不会看到这个的
 
 ![](_assets/result.png)
 
@@ -60,7 +60,7 @@ title: 基础
 
 ![](_assets/vul-color.png)
 
-在使用 `/vul evel` 时，语句的返回值会在 `< > Result:` 显示
+在使用 `/vul eval` 时，语句的返回值会在 `< > Result:` 显示
 
 于是我们可以知道，`color` 动作先翻译了颜色，然后把翻译好的交给了 `Tell` 动作
 

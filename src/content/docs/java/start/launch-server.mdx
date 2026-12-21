@@ -162,7 +162,7 @@ export HTTP_PROXY=http://127.0.0.1:7890
 export HTTPS_PROXY=http://127.0.0.1:7890
 ```
 
-其中 `7980` 是你的科学上网软件设置的端口，若有不同，请替换。
+其中 `7890` 是你的科学上网软件设置的端口，若有不同，请替换。
 
 注：输入之后仅对这个命令行窗口有效，`开启新的 / 关闭它` 之后要重新输入。
 
@@ -239,11 +239,11 @@ pause
 前面 `REM` 开头的是注释，大概就是说：
 
 > Forge 需要一组配置好的 JVM 和程序参数。
-> 向 user_JVM_args.txt 添加自定义 JVM 参数
+> 向 user_jvm_args.txt 添加自定义 JVM 参数
 > 在%\*或之前的下一行将自定义程序参数（如 nogui）添加到此文件中
 > 直接将它们传递给此脚本
 
-此时你会发现有一个 `user_JVM_args.txt` 在你的根目录下，打开他，将原来的：
+此时你会发现有一个 `user_jvm_args.txt` 在你的根目录下，打开他，将原来的：
 
 ```bash
 java -Xms2G -Xmx2G -jar server.jar --nogui

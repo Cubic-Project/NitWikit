@@ -195,7 +195,7 @@ send title %text% [with subtitle %text%] [to %players%] [for %time span%] [with 
 send subtitle %text% [to %players%] [for %time span%] [with fade[(-| )]in %time span%] [(and|with) fade[(-| )]out %time span%]
 ```
 
-我们可以大致上认识到 `EffSendTitle` 的基本用法，这里面面有很多可选项和类型，我们可以根据需要选择使用。
+我们可以大致上认识到 `EffSendTitle` 的基本用法，这里面有很多可选项和类型，我们可以根据需要选择使用。
 
 ```skript
 on join:
@@ -1137,7 +1137,7 @@ function smoothUtils(duration:number,from:location,to:location,time:number) :: l
     set {_pitch} to lerp({_from}'s pitch,{_to}'s pitch,{_tickrate})
     return (location({_x}, {_y}, {_z}, {_from}'s world, {_yaw}, {_pitch}))
 
-#> 差值算法
+#> 插值算法
 function lerp(from:number,to:number,tickrate:number) :: number:
     return ({_from} + ({_to} - {_from}) * {_tickrate})
 ```

@@ -42,7 +42,7 @@ Waterfall 仍然会合并来自 BungeeCord 的更改。
 
 | 名称                                                                             | 介绍                                                                             | 价格                  |
 | -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | --------------------- |
-| [NullCordX](https://polymart.org/resource/nullcordx.1476/updates)                | 基于反机器人原生构建的复杂瀑布叉，提高了性能                                     | 10 美元               |
+| [NullCordX](https://polymart.org/resource/nullcordx.1476/updates)                | 基于反机器人原生构建的复杂 Waterfall 分支，提高了性能                                     | 10 美元               |
 | [XCord](https://builtbybit.com/resources/xcord-high-performance-anti-bot.16843/) | BC 叉：高级反机器人 性能 反漏洞利用 Anti-SpigotExploit(1.7-1.20.4)               | 10 美元               |
 | [FlameCord](https://www.flamecord.com/)                                          | 终极反机器人解决方案，Anti-VPN 和高性能 BungeeCord 分叉，适用于 Minecraft 服务器 | 6 美元 (永久 15 美元) |
 

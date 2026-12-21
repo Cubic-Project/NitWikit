@@ -18,7 +18,7 @@ Velocity 可以说是目前最优秀的 **Minecraft 代理端** 之一，由经�
 
 当然，mod 服务端原生不支持 Velocity，需要安装让 mod 端支持 Velocity 的 mod
 
-- Fabric 端支持 Velocity mod：[CrossTitch](https://www.curseforge.com/minecraft/mc-mods/crossstitch)
+- Fabric 端支持 Velocity mod：[CrossStitch](https://www.curseforge.com/minecraft/mc-mods/crossstitch)
 
 - Fabric 端支持 Velocity mod：[FabricProxy-Lite](https://modrinth.com/mod/fabricproxy-lite)
 
@@ -83,7 +83,7 @@ A: 如果你的服务器会出现这种情况：
 
 ~~虽然没什么人遇到这个问题就是了~~
 
-5. Q：在加入到 Froge 服务器时 readTimeout
+5. Q：在加入到 Forge 服务器时 readTimeout
 
 A: 一句话，mod 太多太大导致连接时间延长了。
 你可以减少服务器的 mod 数量或者在 Velocity 配置文件中设置 `read-timeout` 的值，同时在你的 Forge 子服的启动参数中添加 `-Dfml.readTimeout` 参数来提高阈值。

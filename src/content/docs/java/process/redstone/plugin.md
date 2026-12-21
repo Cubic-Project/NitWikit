@@ -184,7 +184,7 @@ unsupported-settings:
     # 设为 false，以允许用户名包含特殊字符，但可能导致命令或插件问题
     perform-username-validation: false
     # 是否跳过绊线钩放置校验
-    # 设为 true，以允许使用拌线钩复制
+    # 设为 true，以允许使用绊线钩复制
     skip-tripwire-hook-placement-validation: true
     # 在使用盾牌格挡时，是否跳过原版的伤害 tick 计算
     #
@@ -289,7 +289,7 @@ Leaves 的实现方式决定了 Leaves 不可能完全符合原版特性，如�
 
 :::
 
-Leaves 是一个专注于生电玩家的 Minecraft 服务端，皆在还原被上游破坏的原版特性，也是目前插件端核心中对于生电适配性最高的核心。
+Leaves 是一个专注于生电玩家的 Minecraft 服务端，旨在还原被上游破坏的原版特性，也是目前插件端核心中对于生电适配性最高的核心。
 
 其配置文件 `leaves.yml` 提供了涵盖性能优化、问题修复、原版机制恢复以及玩法增强等各种生电友好的自定义配置项。
 

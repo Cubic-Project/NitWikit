@@ -62,7 +62,7 @@ network_compression_threshold: 256
 groups:
     md_5:
         - admin
-# 连接间隔，当玩家退出后多就能加入，在这里一秒等于 1000，4000=4 秒
+# 连接间隔，当玩家退出后多久能加入，在这里一秒等于 1000，4000=4 秒
 connection_throttle: 4000
 # 机器码，请不要修改，修改之后就会 duang 的没用
 stats: c86020bc-ddf6-467e-84d9-90974afcf90e

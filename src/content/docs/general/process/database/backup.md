@@ -58,7 +58,7 @@ mysql -u root -p mydb < mydb_backup.sql
 
 ![](_assets/37.png)
 
-**那我可以指定把数据库备份放在那里吗？**
+**那我可以指定把数据库备份放在哪里吗？**
 
 当然可以！
 

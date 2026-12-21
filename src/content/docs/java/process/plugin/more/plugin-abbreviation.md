@@ -57,7 +57,7 @@ title: 插件缩写
 
 | 全名               | 作者              | 缩写 |
 | ------------------ | ----------------- | ---- |
-| FasyAsyncWorldEdit | IntellectualSites | fawe |
+| FastAsyncWorldEdit | IntellectualSites | fawe |
 
 ### G
 
@@ -199,4 +199,4 @@ title: 插件缩写
 
 | 全名    | 作者 | 缩写 |
 | ------- | ---- | ---- |
-| Zapkiel | 坏黑 | zap  |
+| Zaphkiel | 坏黑 | zap  |

@@ -26,7 +26,7 @@ Bukkit -> Spigot -> Paper 这基本是服务端发展的现状，**Paper 支持�
 
 :::
 
-Purfferfish - 是基于 Paper 的一个专注实体性能优化的 Fork；
+Pufferfish - 是基于 Paper 的一个专注实体性能优化的 Fork；
 
 Gale - 是基于 Paper 的一个专注各种性能优化的 Fork；
 
@@ -46,7 +46,7 @@ Fabric 和 Forge 作为 Minecraft 中最常用的两个模组加载器，即使�
 
 ## Forge / NeoForge
 
-Forge 是较早版本出现的模组加载器，设计上有一些历史包袱导致，有大量的知名 mod 基于 Forge 开。
+Forge 是较早版本出现的模组加载器，设计上有一些历史包袱导致，有大量的知名 mod 基于 Forge 开发。
 
 NeoForge 是 Forge 的 Fork。这个分支是因为原 Forge 团队由于常年不合重新组建了新的团队，
 

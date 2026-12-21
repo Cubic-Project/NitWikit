@@ -14,7 +14,7 @@ title: GeyserMEG4 支持
 
 <!--markdownlint-disable line-length-->
 
-| 前置插件                  | 橡木链接                                                                    | 作用                                 |
+| 前置插件                  | 项目链接                                                                    | 作用                                 |
 | :------------------------ | :-------------------------------------------------------------------------- | :----------------------------------- |
 | GeyserUtils               | [GeyserUtils](https://github.com/zimzaza4/GeyserUtils)                      | 让你的 Geyser 支持调用一些 BE 的东西 |
 | GeyserModelEngine         | [GitHub](https://github.com/zimzaza4/GeyserModelEngine)                     | 你猜                                 |

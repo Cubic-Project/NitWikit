@@ -32,7 +32,7 @@ sidebar:
 
 - 界面美观
 
-- Premium 版本支持多种数据库的管理，如 MySQL、MangoDB 等
+- Premium 版本支持多种数据库的管理，如 MySQL、MongoDB 等
 
 #### 劣势
 
@@ -122,7 +122,7 @@ GitHub https://github.com/HeidiSQL/HeidiSQL
 
 - 界面简洁
 
-- 支持多种数据库的管理，如 MySQL、MangoDB 等
+- 支持多种数据库的管理，如 MySQL、MongoDB 等
 
 #### 劣势
 

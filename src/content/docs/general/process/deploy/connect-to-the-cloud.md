@@ -87,7 +87,7 @@ sidebar:
 
 [申请公网 ip](/general/process/deploy/apply-for-public-ip-address)
 
-如果申请不到，那么为了在没有公网 IP 的情况下连接到你的内外机器，你需要 **内网穿透 (frp)**
+如果申请不到，那么为了在没有公网 IP 的情况下连接到你的内网机器，你需要 **内网穿透 (frp)**
 
 [内网穿透](/general/process/deploy/intranet-penetration)
 

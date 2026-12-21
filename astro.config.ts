@@ -994,7 +994,7 @@ export default defineConfig({
                                     ]
                                 },
                                 {
-                                    label: "WaterdogePE 跨服",
+                                    label: "WaterdogPE 跨服",
                                     items: [
                                         "bedrock/waterdogepe/intro",
                                         {

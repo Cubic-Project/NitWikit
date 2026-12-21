@@ -115,7 +115,7 @@ BungeeCord、Velocity 和各种 Minecraft 服务端均可以安装 Via。但如�
 
 ### Via 的版本选择
 
-如果选择同时安装 ViaVersion 和 ViaBackward，他们的版本尽量选择相同的。
+如果选择同时安装 ViaVersion 和 ViaBackwards，他们的版本尽量选择相同的。
 
 ### 为什么我在服务器安装 Via 后，仍然显示版本不支持？
 

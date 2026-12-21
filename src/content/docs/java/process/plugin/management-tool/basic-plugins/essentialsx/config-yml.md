@@ -138,7 +138,7 @@ near-radius: 200
 # 示例：item-spawn-blacklist: lava_bucket,tnt,end_crystal
 item-spawn-blacklist:
 
-# 如果您想要基于权限的物品重生规则，请将此设置为 true。
+# 如果您想要基于权限的物品生成规则，请将此设置为 true。
 # 注意：如果设置为 true，上面的 'item-spawn-blacklist' 将被忽略。
 # 示例权限（这些应添加到您的权限管理器中）：
 #  - essentials.itemspawn.item-all
@@ -152,7 +152,7 @@ item-spawn-blacklist:
 # 更多信息，请访问 https://wiki.ess3.net/wiki/Command_Reference/ICheat#Item.2FGive
 permission-based-item-spawn: false
 
-# 每次使用 /spawnmob 命令可以重生的实体的最大数量。
+# 每次使用 /spawnmob 命令可以生成的实体的最大数量。
 spawnmob-limit: 10
 
 # 使用 /lightning 时，是否应通知被击中的玩家？
@@ -368,7 +368,7 @@ kit-auto-equip: false
 # 如果为 false，/createkit 将直接将工具包添加到 'kits.yml' 配置文件中。
 pastebin-createkit: false
 
-# 确定 /createkit 是否将使用 NBT 物品序列化重生工具包。
+# 确定 /createkit 是否将使用 NBT 物品序列化生成工具包。
 # 如果为 true，/createkit 将以 NBT 形式存储物品。否则，它将使用 EssentialsX 的人类可读物品格式。
 # 通过使用 NBT 序列化，/createkit 可以存储带有复杂元数据的物品，如潜影盒和带有自定义属性的武器。
 # 警告：此选项仅适用于 1.15.2+ Paper 服务器，并且会绕过其他插件（如 Magic）的任何自定义序列化器。
@@ -642,11 +642,11 @@ oversized-stacksize: 64
 # 'essentials.repair.enchanted' 为某些玩家允许它。
 repair-enchanted: true
 
-# 在工具包和物品重生中允许"不安全"的附魔。
+# 在工具包和物品生成中允许"不安全"的附魔。
 # 警告：混合和过度升级某些附魔可能会导致客户端、服务器和插件出现问题。
 unsafe-enchantments: false
 
-# /tree 和 /bigtree 命令可以从玩家重生树的最大距离（以方块为单位）。
+# /tree 和 /bigtree 命令可以从玩家生成树的最大距离（以方块为单位）。
 tree-command-range-limit: 300
 
 # EssentialsX 是否应在传送监听器中跟踪玩家的前一个位置以便 /back？
@@ -778,10 +778,10 @@ log-command-block-commands: true
 # 示例：CONSOLE issued server command: /<命令>
 log-console-commands: true
 
-# 设置使用 /fireball 重生的射弹的最大速度。
+# 设置使用 /fireball 生成的射弹的最大速度。
 max-projectile-speed: 8
 
-# 设置用户可以使用 /itemlore 命令设置的最大传说行数。
+# 设置用户可以使用 /itemlore 命令设置的最大Lore 行数。
 # 拥有 'essentials.itemlore.bypass' 权限的玩家能够绕过此限制。
 max-itemlore-lines: 10
 
@@ -1109,7 +1109,7 @@ protect:
             drowned: false
             # 防止哞菇在被雷击时改变颜色。
             mooshroom: false
-        # 防止生物的重生。如果缺少某个生物，您可以按照下面的格式添加它。
+        # 防止生物的生成。如果缺少某个生物，您可以按照下面的格式添加它。
         spawn:
             creeper: false
             skeleton: false
